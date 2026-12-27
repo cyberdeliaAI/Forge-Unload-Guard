@@ -28,13 +28,13 @@ This extension hooks into the browser's `beforeunload` event and asks you to con
 ### From the Extensions tab
 Use **Install from URL** and paste:
 ```
-https://github.com/kaosnews/Forge-Unload-Guard.git
+https://github.com/cyberdeliaAI/Forge-Unload-Guard.git
 ```
 
 ### Manual install
 ```bash
 cd /path/to/stable-diffusion-webui/extensions
-git clone https://github.com/kaosnews/Forge-Unload-Guard.git
+git clone https://github.com/cyberdeliaAI/Forge-Unload-Guard.git
 ```
 
 Restart the WebUI after installing.
